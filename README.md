@@ -2,7 +2,13 @@
 
 ### Frontend Developer | React.js | Next.js | TypeScript
 
-Building modern, scalable, and high-performance web applications with a strong focus on user experience, clean code, and maintainable architecture.
+## 👨‍💻 About Me
+
+I'm a Frontend Developer with **3+ years** of experience specializing in React.js, Next.js, and TypeScript. I build responsive, scalable, and high-performance web applications, focusing on creating intuitive user experiences and maintainable frontend architectures.
+
+My experience includes developing reusable UI components, integrating REST APIs, implementing state management solutions, and optimizing application performance. I enjoy turning complex requirements into clean, practical, and well-structured solutions.
+
+I'm passionate about software engineering, continuously strengthening my technical skills, and building products that deliver real value. Currently open to Frontend Developer opportunities (Remote / On-site).
 
 <p align="left">
   <a href="https://waseemabdelhadi.com/en">
