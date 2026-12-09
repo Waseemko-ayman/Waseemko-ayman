@@ -9,7 +9,7 @@
 - 📫 How to reach me: **wasimabdelhadi78@gmail.com**
 
 <h3 align="left">Connect with me:</h3>
-<p align="left"><a href="https://twitter.com/waseemabdalhady" target="_blank"><img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" height="30" width="40" /></a>&nbsp;<a href="https://www.linkedin.com/in/waseem-abd-elhadi-1b293624b/" target="_blank"><img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" height="30" width="40" /></a>&nbsp;<a href="https://wa.me/972592164680" target="_blank"><img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/whatsapp.svg" height="30" width="40" /></a></p>
+<p align="left"><a href="https://www.linkedin.com/in/waseem-abd-elhadi-1b293624b/" target="_blank"><img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" height="30" width="40" /></a>&nbsp;<a href="https://wa.me/972592164680" target="_blank"><img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/whatsapp.svg" height="30" width="40" /></a></p>
 <hr />
 <h3 align="left">Languages and Tools:</h3>
 <img
@@ -18,10 +18,5 @@
   style="transition: transform 0.2s; border-radius: 10px; border: 2px solid #fff; padding: 8px; box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);"
 />
 
-<div align="center">
-  <p><img align="center" src="https://github-readme-stats.vercel.app/api/top-langs?username=waseemko-ayman&show_icons=true&locale=en&layout=compact" alt="waseemko-ayman" /></p>
-
 <p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=waseemko-ayman&" alt="waseemko-ayman" /></p>
 </div>
-
-<p align="center"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=Waseemko-ayman" alt="Waseemko-ayman" /></a> </p>
