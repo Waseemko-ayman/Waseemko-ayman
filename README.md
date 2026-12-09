@@ -88,14 +88,6 @@ A donation platform developed to support charitable initiatives, featuring payme
 
 **Tech Stack:** Next.js, TypeScript, Supabase, Stripe, PayPal.
 
-### 5. Aya Al-Aidy — Professional Portfolio
-
-A client portfolio website for an English translator, featuring a content management dashboard for managing portfolio information, certificates, and contact submissions.
-
-**Tech Stack:** Next.js, TypeScript, Tailwind CSS, Supabase.
-
-🔗 [Live Demo](https://aya-alaidy.vercel.app/)
-
 ### 🌐 Personal Portfolio
 
 Explore my work, projects, and professional background.
@@ -122,9 +114,6 @@ Explore my work, projects, and professional background.
 <p align="left">
   <a href="https://www.linkedin.com/in/waseem-abd-elhadi-1b293624b/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="https://twitter.com/waseemabdalhady" target="_blank">
-    <img src="https://img.shields.io/badge/Twitter-Follow-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white" alt="Twitter" />
   </a>
   <a href="https://wa.me/972592164680" target="_blank">
     <img src="https://img.shields.io/badge/WhatsApp-Message-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" />
